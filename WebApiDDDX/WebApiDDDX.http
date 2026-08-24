@@ -1,0 +1,6 @@
+@WebApiDDDX_HostAddress = https://localhost:7017
+
+GET {{WebApiDDDX_HostAddress}}/api/v1/users
+Accept: application/json
+
+###

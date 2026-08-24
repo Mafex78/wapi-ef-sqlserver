@@ -1,0 +1,8 @@
+<Solution>
+  <Project Path="Shared.Application/Shared.Application.csproj" />
+  <Project Path="Shared.Domain/Shared.Domain.csproj" />
+  <Project Path="WebApiDDDX.Application/WebApiDDDX.Application.csproj" />
+  <Project Path="WebApiDDDX.Domain/WebApiDDDX.Domain.csproj" />
+  <Project Path="WebApiDDDX.Infrastructure/WebApiDDDX.Infrastructure.csproj" />
+  <Project Path="WebApiDDDX/WebApiDDDX.csproj" />
+</Solution>
